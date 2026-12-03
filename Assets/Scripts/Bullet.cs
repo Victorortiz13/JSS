@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class MoveRight : MonoBehaviour
+public class Bullet : MonoBehaviour
 {
     public Rigidbody2D rBody;
     public float speed;
@@ -15,11 +15,21 @@ public class MoveRight : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (transform.position.x > rightBound && gameObject.CompareTag("Projectile"))
+        if (transform.position.x > rightBound)
         {
             Destroy(gameObject);
         }
 
-
     }
+
+    void OnCollisionEnter2D(Collision2D collider)
+    {
+        if (collider.gameObject.CompareTag("Enemy"))
+        {
+            Debug.Log("Hit");
+            Destroy(gameObject);
+            Destroy(collider.gameObject);
+        }
+    }
+
 }

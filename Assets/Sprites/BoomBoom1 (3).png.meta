@@ -1,58 +1,58 @@
 fileFormatVersion: 2
-guid: 14c39c857e598e54d8abb786ce5fcb44
+guid: 4345d2bb002592146ac04350632f2c5a
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3791688785477248809
-    second: BoomBoom1_0
+      213: -9028915508958388948
+    second: BoomBoom1 (3)_0
   - first:
-      213: -3155549481952591034
-    second: BoomBoom1_1
+      213: -2536210363701289059
+    second: BoomBoom1 (3)_1
   - first:
-      213: 5814391629433151274
-    second: BoomBoom1_2
+      213: -5029101820151898917
+    second: BoomBoom1 (3)_2
   - first:
-      213: 8507063634833109954
-    second: BoomBoom1_3
+      213: 1392518168291526569
+    second: BoomBoom1 (3)_3
   - first:
-      213: 2806807951247083086
-    second: BoomBoom1_4
+      213: -5637655015445954367
+    second: BoomBoom1 (3)_4
   - first:
-      213: -2329804375873740536
-    second: BoomBoom1_5
+      213: -9062603911624700482
+    second: BoomBoom1 (3)_5
   - first:
-      213: -4953942168426458707
-    second: BoomBoom1_6
+      213: 7708421945534795177
+    second: BoomBoom1 (3)_6
   - first:
-      213: -71773588709669560
-    second: BoomBoom1_7
+      213: 5251218907176639970
+    second: BoomBoom1 (3)_7
   - first:
-      213: 8318165198448007444
-    second: BoomBoom1_8
+      213: -7911018856388890257
+    second: BoomBoom1 (3)_8
   - first:
-      213: 3771740430908199424
-    second: BoomBoom1_9
+      213: -8143214278474942301
+    second: BoomBoom1 (3)_9
   - first:
-      213: 8225225972188701631
-    second: BoomBoom1_10
+      213: -5471220934085190746
+    second: BoomBoom1 (3)_10
   - first:
-      213: -249192864082526656
-    second: BoomBoom1_11
+      213: -3842837049798333996
+    second: BoomBoom1 (3)_11
   - first:
-      213: 6939516404875815603
-    second: BoomBoom1_12
+      213: 6998297563649316403
+    second: BoomBoom1 (3)_12
   - first:
-      213: -8487712557417466789
-    second: BoomBoom1_13
+      213: -327051165600085502
+    second: BoomBoom1 (3)_13
   - first:
-      213: -1456362796425367228
-    second: BoomBoom1_14
+      213: -1794923646121206824
+    second: BoomBoom1 (3)_14
   - first:
-      213: -383754609242440624
-    second: BoomBoom1_15
+      213: -3295825910736850725
+    second: BoomBoom1 (3)_15
   - first:
-      213: -886722248765104804
-    second: BoomBoom1_16
+      213: 1405710618115135034
+    second: BoomBoom1 (3)_16
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -99,7 +99,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 32
+  spritePixelsToUnits: 100
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -187,7 +187,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BoomBoom1_0
+      name: BoomBoom1 (3)_0
       rect:
         serializedVersion: 2
         x: 0
@@ -202,14 +202,14 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 7d8dbca8327316bc0800000000000000
-      internalID: -3791688785477248809
+      spriteID: c2d158d8e29d2b280800000000000000
+      internalID: -9028915508958388948
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_1
+      name: BoomBoom1 (3)_1
       rect:
         serializedVersion: 2
         x: 32
@@ -222,16 +222,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 1cde3a2b30f4bcd4d95d248050fe7c3d
-      internalID: -3155549481952591034
+      spriteID: d9f9be39c129dccd0800000000000000
+      internalID: -2536210363701289059
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_2
+      name: BoomBoom1 (3)_2
       rect:
         serializedVersion: 2
         x: 64
@@ -244,16 +244,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: e33bbd30fa5b52d458f27954e06b34c9
-      internalID: 5814391629433151274
+      spriteID: bdc53963a8a053ab0800000000000000
+      internalID: -5029101820151898917
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_3
+      name: BoomBoom1 (3)_3
       rect:
         serializedVersion: 2
         x: 0
@@ -266,16 +266,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 6686aa711e9e00c4f9887dcac362d530
-      internalID: 8507063634833109954
+      spriteID: 9a74b4c65e7335310800000000000000
+      internalID: 1392518168291526569
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_4
+      name: BoomBoom1 (3)_4
       rect:
         serializedVersion: 2
         x: 32
@@ -288,16 +288,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 3d61afd08b70a23449b133395d1fc5f7
-      internalID: 2806807951247083086
+      spriteID: 1c0052e02a603c1b0800000000000000
+      internalID: -5637655015445954367
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_5
+      name: BoomBoom1 (3)_5
       rect:
         serializedVersion: 2
         x: 64
@@ -310,16 +310,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 53ad620243ba3c1428c58740b5fe108d
-      internalID: -2329804375873740536
+      spriteID: ebd4b8312c92b3280800000000000000
+      internalID: -9062603911624700482
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_6
+      name: BoomBoom1 (3)_6
       rect:
         serializedVersion: 2
         x: 0
@@ -332,16 +332,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: ab33f08f13f69a3419df47b2a1152393
-      internalID: -4953942168426458707
+      spriteID: 9ad4d622be0d9fa60800000000000000
+      internalID: 7708421945534795177
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_7
+      name: BoomBoom1 (3)_7
       rect:
         serializedVersion: 2
         x: 32
@@ -354,16 +354,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 5c2c0ddcb37a3c24c8abfaad3c6e9f32
-      internalID: -71773588709669560
+      spriteID: 2ed141026c310e840800000000000000
+      internalID: 5251218907176639970
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_8
+      name: BoomBoom1 (3)_8
       rect:
         serializedVersion: 2
         x: 64
@@ -376,16 +376,16 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 78ed68830ee3d0f4d951b1f2fa41e2b1
-      internalID: 8318165198448007444
+      spriteID: f61f585b34a663290800000000000000
+      internalID: -7911018856388890257
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BoomBoom1_9
+      name: BoomBoom1 (3)_9
       rect:
         serializedVersion: 2
         x: 0
@@ -398,10 +398,32 @@ TextureImporter:
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: 0
+      tessellationDetail: -1
       bones: []
-      spriteID: 139312a6d2eb7614a8b06caa94bc916a
-      internalID: 3771740430908199424
+      spriteID: 3a8bc9122cd7dfe80800000000000000
+      internalID: -8143214278474942301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoomBoom1 (3)_10
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6abdb285c815214b0800000000000000
+      internalID: -5471220934085190746
       vertices: []
       indices: 
       edges: []
@@ -410,7 +432,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 5e97eb03825dee720800000000000000
+    spriteID: b8f0dc0d82f97a84ba0e5026bc0ec1d4
     internalID: 0
     vertices: []
     indices: 
@@ -422,16 +444,17 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":3.0,"y":4.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      BoomBoom1_0: -3791688785477248809
-      BoomBoom1_1: -3155549481952591034
-      BoomBoom1_2: 5814391629433151274
-      BoomBoom1_3: 8507063634833109954
-      BoomBoom1_4: 2806807951247083086
-      BoomBoom1_5: -2329804375873740536
-      BoomBoom1_6: -4953942168426458707
-      BoomBoom1_7: -71773588709669560
-      BoomBoom1_8: 8318165198448007444
-      BoomBoom1_9: 3771740430908199424
+      BoomBoom1 (3)_0: -9028915508958388948
+      BoomBoom1 (3)_1: -2536210363701289059
+      BoomBoom1 (3)_10: -5471220934085190746
+      BoomBoom1 (3)_2: -5029101820151898917
+      BoomBoom1 (3)_3: 1392518168291526569
+      BoomBoom1 (3)_4: -5637655015445954367
+      BoomBoom1 (3)_5: -9062603911624700482
+      BoomBoom1 (3)_6: 7708421945534795177
+      BoomBoom1 (3)_7: 5251218907176639970
+      BoomBoom1 (3)_8: -7911018856388890257
+      BoomBoom1 (3)_9: -8143214278474942301
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
