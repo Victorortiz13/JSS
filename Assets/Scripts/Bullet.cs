@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Bullet : MonoBehaviour
+public class Bullet : Damage
 {
     public Rigidbody2D rBody;
     public float speed;
@@ -28,7 +28,7 @@ public class Bullet : MonoBehaviour
         {
             Debug.Log("Hit");
             Destroy(gameObject);
-            Destroy(collider.gameObject);
+
         }
     }
 

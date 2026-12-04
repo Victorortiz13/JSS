@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.InputSystem.Interactions;
 
-public class Player : MonoBehaviour
+public class Player : Health
 {
     public Rigidbody2D rb;
     public float flyStrength;
@@ -62,12 +62,25 @@ public class Player : MonoBehaviour
     {
         if (collision.gameObject.CompareTag("Death Zone") && gameOver == false)
         {
-            gameOver = true;
-            Debug.Log("Game Over!");
-            boomAnim.transform.position = playerPos.position;
-            boomAnim.SetActive(true);
-            gameObject.SetActive(false);
+            Die();
         }
+
+        if (currentHealth <= 0f)
+        {
+            Die();
+        }
+
     }
+
+    public override void Die()
+    {
+        gameOver = true;
+        Debug.Log("Game Over!");
+        boomAnim.transform.position = playerPos.position;
+        boomAnim.SetActive(true);
+        gameObject.SetActive(false);
+
+    }
+
 
 }

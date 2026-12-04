@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class Enemy : MonoBehaviour
+public class Enemy : Health
 {
     public float fireRate = 1.0f;
     private float fireTime;
@@ -13,17 +13,23 @@ public class Enemy : MonoBehaviour
     void Start()
     {
           
+
     }
 
     void Shooting()
     {
+        if (fireTime > fireRate)
+        {
             Instantiate(bullet, bulletPos.position, bullet.transform.rotation);
+            fireTime = 0;
+
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
-        
+        fireTime += Time.deltaTime;
     }
 
     private void OnTriggerEnter2D(Collider2D collider)

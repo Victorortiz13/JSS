@@ -179,5 +179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0d0582dfba15a0749998e9b4a5735dd1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyBullet
+  damage: 20
+  targetTag: Player
   rBody: {fileID: -8551370198881459349}
   speed: 25

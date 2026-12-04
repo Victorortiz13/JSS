@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class EnemyBullet : MonoBehaviour
+public class EnemyBullet : Damage
 {
     public Rigidbody2D rBody;
     public float speed;

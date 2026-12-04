@@ -179,5 +179,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66f54da520719e4499b9719c845d8c0a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MoveRight
+  damage: 20
+  targetTag: Enemy
   rBody: {fileID: -8551370198881459349}
   speed: 25
