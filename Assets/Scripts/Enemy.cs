@@ -39,8 +39,15 @@ public class Enemy : Health
             Debug.Log("Spotted!");
             Shooting();
         }
+
     }
 
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (currentHealth <= 0f)
+        {
+            Die();
+        }
+    }
 
-    
 }

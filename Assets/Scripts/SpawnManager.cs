@@ -8,6 +8,8 @@ public class SpawnManager : MonoBehaviour
     public int waveNumber = 1;
     public int enemyCount;
     private bool nextWaveSpawn;
+    private bool gameOver;
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -19,11 +21,11 @@ public class SpawnManager : MonoBehaviour
     void Update()
     {
         enemyCount = GameObject.FindGameObjectsWithTag("Enemy").Length;
-        if (enemyCount == 0 && nextWaveSpawn == false)
+        if (enemyCount == 0 && nextWaveSpawn == false && gameOver == false)
         {
-            nextWaveSpawn = true;
-            waveNumber++;
-            StartCoroutine(WaveCooldownRoutine());
+             nextWaveSpawn = true;
+             waveNumber++;
+             StartCoroutine(WaveCooldownRoutine());
         }
     }
 

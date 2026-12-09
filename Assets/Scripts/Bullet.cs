@@ -22,14 +22,6 @@ public class Bullet : Damage
 
     }
 
-    void OnCollisionEnter2D(Collision2D collider)
-    {
-        if (collider.gameObject.CompareTag("Enemy"))
-        {
-            Debug.Log("Hit");
-            Destroy(gameObject);
 
-        }
-    }
 
 }

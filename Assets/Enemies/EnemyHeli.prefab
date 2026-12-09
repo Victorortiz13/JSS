@@ -208,14 +208,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   maxHealth: 100
-  currentHealth: 0
+  currentHealth: 100
   onHealthChanged:
     m_PersistentCalls:
       m_Calls: []
   onDeath:
     m_PersistentCalls:
       m_Calls: []
-  fireRate: 1
+  fireRate: 0.5
   bullet: {fileID: 7020196672276715571, guid: 151b4864003f2c84db1201ac8f9248da, type: 3}
   bulletPos: {fileID: 6881726231401573031}
   spottedBox: {fileID: 5864389396110161637}
@@ -254,7 +254,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -2.5, y: 0}
+  m_Offset: {x: -4.4, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -264,5 +264,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 5, y: 0.2}
+  m_Size: {x: 0.3, y: 0.1}
   m_EdgeRadius: 0

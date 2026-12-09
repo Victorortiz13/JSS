@@ -17,7 +17,7 @@ public class Damage : MonoBehaviour
         
     }
 
-    private void OnTriggerEnter2D(Collider2D collision)
+    public void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag(targetTag))
         {
@@ -25,6 +25,7 @@ public class Damage : MonoBehaviour
             {
                 targetHealth.TakeDamage(damage);
                 Debug.Log("Hit");
+                Destroy(gameObject);
             }
         }
     }

@@ -21,13 +21,4 @@ public class EnemyBullet : Damage
         }
     }
 
-    void OnTriggerEnter2D(Collider2D collider)
-    {
-        if (collider.gameObject.CompareTag("Player"))
-        {
-            Debug.Log("Hit Player");
-            Destroy(gameObject);
-        }
-    }
-
 }
